@@ -26,6 +26,7 @@
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sruthikj/leet-code/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0136-single-number](https://github.com/Sruthikj/leet-code/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Sruthikj/leet-code/tree/main/0283-move-zeroes/) | Easy |
@@ -52,12 +53,14 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Sruthikj/leet-code/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sruthikj/leet-code/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Sruthikj/leet-code/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
@@ -80,6 +83,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Sruthikj/leet-code/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Sruthikj/leet-code/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
@@ -122,4 +126,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
