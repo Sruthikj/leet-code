@@ -28,6 +28,7 @@
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sruthikj/leet-code/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sruthikj/leet-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/Sruthikj/leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/Sruthikj/leet-code/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
@@ -88,6 +89,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Sruthikj/leet-code/tree/main/0001-two-sum/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/Sruthikj/leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Sruthikj/leet-code/tree/main/0242-valid-anagram/) | Easy |
@@ -145,4 +147,8 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Sruthikj/leet-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sruthikj/leet-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Sruthikj/leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
