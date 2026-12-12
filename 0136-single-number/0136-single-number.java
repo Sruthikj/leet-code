@@ -1,19 +1,26 @@
 class Solution {
     public int singleNumber(int[] nums) {
         
-        Set<Integer> s = new HashSet<Integer>();
+        HashMap<Integer,Integer> h1 = new HashMap<>();
+
         for(int i=0;i<nums.length;i++)
         {
-            if(s.contains(nums[i]))
+            if(h1.containsKey(nums[i]))
             {
-                s.remove(nums[i]);
+                h1.put(nums[i],h1.get(nums[i])+1);
             }
             else
             {
-                s.add(nums[i]);
+                h1.put(nums[i],1);
             }
         }
-
-        return s.iterator().next();
+        for(Integer x:h1.keySet())
+        {
+            if(h1.get(x)==1)
+            {
+                return x;
+            }
+        }
+        return -1;
     }
 }
