@@ -24,6 +24,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Sruthikj/leet-code/tree/main/0001-two-sum/) | Easy |
+| [0048-rotate-image](https://github.com/Sruthikj/leet-code/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/Sruthikj/leet-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sruthikj/leet-code/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -80,11 +81,13 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Sruthikj/leet-code/tree/main/0048-rotate-image/) | Medium |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Sruthikj/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Sruthikj/leet-code/tree/main/0048-rotate-image/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/Sruthikj/leet-code/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
