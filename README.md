@@ -44,6 +44,7 @@
 | [1672-richest-customer-wealth](https://github.com/Sruthikj/leet-code/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Sruthikj/leet-code/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Sruthikj/leet-code/tree/main/1929-concatenation-of-array/) | Easy |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/Sruthikj/leet-code/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sruthikj/leet-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sruthikj/leet-code/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Simulation
