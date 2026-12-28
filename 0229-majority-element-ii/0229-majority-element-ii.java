@@ -1,37 +1,60 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) 
     {
-        List<Integer> res = new ArrayList<>();
+        List<Integer> res = new ArrayList<Integer>();
         int n = nums.length/3;
+
+        int ele1 = Integer.MIN_VALUE;
+        int count1 = 0;
+
+        int ele2 = Integer.MIN_VALUE;
+        int count2 = 0;
+
         for(int i=0;i<nums.length;i++)
         {
-            boolean isPresent = false;
-            for(int k=0;k<i;k++)
+            if(count1==0 && ele2!=nums[i])
             {
-                if(nums[i]==nums[k])
-                {
-                    isPresent = true;
-                    break;
-                }
+                ele1 = nums[i];
+                count1++;
             }
-            if(isPresent)
+            else if(count2==0 && ele1!=nums[i])
             {
-                continue;
+                ele2 = nums[i];
+                count2++;
             }
-            int count = 1;
-            for(int j=i+1;j<nums.length;j++)
+            else if(ele1 == nums[i])
             {
-                if(nums[i]==nums[j])
-                {
-                    count++;
-                }
+                count1++;
             }
-            if(count>n)
+            else if(ele2 == nums[i])
             {
-                res.add(nums[i]);
+                count2++;
+            }
+            else
+            {
+                count1--;
+                count2--;
             }
         }
-        return res;
+
+        int c1 = 0;
+        int c2 = 0;
+
+        for(int i=0;i<nums.length;i++)
+        {
+            if(nums[i]==ele1)
+            {
+                c1++;
+            }
+            else if(nums[i]==ele2)
+            {
+                c2++;
+            }
+        }
+
+        if(c1>n) {res.add(ele1);}
+        if(c2>n) {res.add(ele2);}
         
+        return res;
     }
 }
