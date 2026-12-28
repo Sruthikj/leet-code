@@ -34,6 +34,7 @@
 | [0136-single-number](https://github.com/Sruthikj/leet-code/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
+| [0229-majority-element-ii](https://github.com/Sruthikj/leet-code/tree/main/0229-majority-element-ii/) | Medium |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Sruthikj/leet-code/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/Sruthikj/leet-code/tree/main/0414-third-maximum-number/) | Easy |
@@ -65,6 +66,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/Sruthikj/leet-code/tree/main/0229-majority-element-ii/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Sruthikj/leet-code/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sruthikj/leet-code/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Sorting
@@ -73,6 +75,7 @@
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
+| [0229-majority-element-ii](https://github.com/Sruthikj/leet-code/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/Sruthikj/leet-code/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
 | [0414-third-maximum-number](https://github.com/Sruthikj/leet-code/tree/main/0414-third-maximum-number/) | Easy |
@@ -100,6 +103,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Sruthikj/leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Sruthikj/leet-code/tree/main/0217-contains-duplicate/) | Easy |
+| [0229-majority-element-ii](https://github.com/Sruthikj/leet-code/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/Sruthikj/leet-code/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Sruthikj/leet-code/tree/main/0268-missing-number/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Sruthikj/leet-code/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -150,6 +154,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Sruthikj/leet-code/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/Sruthikj/leet-code/tree/main/0229-majority-element-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
