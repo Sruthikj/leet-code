@@ -26,6 +26,7 @@
 | [0001-two-sum](https://github.com/Sruthikj/leet-code/tree/main/0001-two-sum/) | Easy |
 | [0048-rotate-image](https://github.com/Sruthikj/leet-code/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/Sruthikj/leet-code/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/Sruthikj/leet-code/tree/main/0054-spiral-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/Sruthikj/leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sruthikj/leet-code/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sruthikj/leet-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -50,6 +51,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Sruthikj/leet-code/tree/main/0054-spiral-matrix/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/Sruthikj/leet-code/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Sruthikj/leet-code/tree/main/1929-concatenation-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sruthikj/leet-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -89,6 +91,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Sruthikj/leet-code/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/Sruthikj/leet-code/tree/main/0054-spiral-matrix/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/Sruthikj/leet-code/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
